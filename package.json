@@ -1,0 +1,47 @@
+{
+  "name": "agentbill",
+  "version": "1.0.0",
+  "description": "Local-first AI API billing forensics, anomaly detection, auto-fix guardrail generator, and agency client PDF invoicing toolkit (CLI + MCP + Web Workstation). 100% free MIT open-source.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "agentbill": "./bin/agentbill.mjs"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build:cli": "esbuild src/cli/index.ts --bundle --platform=node --format=esm --packages=external --outfile=dist/cli.mjs && esbuild src/mcp/server.ts --bundle --platform=node --format=esm --packages=external --outfile=dist/mcp.mjs",
+    "build": "node scripts/copy-pdf-worker.mjs && npm run build:cli && next build",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-billing",
+    "llm-cost",
+    "openai-billing",
+    "anthropic-billing",
+    "gemini-billing",
+    "finops",
+    "invoice-pdf",
+    "anomaly-detection",
+    "mcp-server",
+    "cli"
+  ],
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.2",
+    "esbuild": "^0.25.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

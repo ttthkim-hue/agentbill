@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+dist/
+deliverables/
+*.tsbuildinfo
+.env*
+tmp_*/
+public/pdf.worker.min.mjs

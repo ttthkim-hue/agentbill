@@ -1,0 +1,9 @@
+# AgentBill
+
+> Local-first MIT open-source AI API billing forensics, anomaly detection, auto-fix guardrail generator, and multi-client agency PDF invoicing toolkit (CLI + MCP + Web Workstation).
+
+- Live Web Workstation (100% browser-local, zero upload): https://ttthkim-hue.github.io/agentbill/
+- Source Repository (MIT): https://github.com/ttthkim-hue/agentbill
+- Supported Inputs: OpenAI CSV, Anthropic CSV, Google Cloud / Gemini CSV, AWS Bedrock CUR CSV, JSON/JSONL logs, and text-based provider PDF billing statements.
+- Supported Outputs: 2-page vector Provider Billing Dispute Evidence Pack PDF, batch Agency Client Margin Invoice PDFs, and drop-in guardrail configs (`agentbill-guard.ts`, `litellm-guard.yaml`, `n8n-circuit-breaker.json`).
+- MCP Tools: `agentbill_audit_file`, `agentbill_generate_dispute_pdf`, `agentbill_generate_client_invoices`, `agentbill_generate_fix_configs`.
