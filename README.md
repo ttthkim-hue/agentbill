@@ -1,6 +1,8 @@
 # AgentBill — Local-First AI Billing Forensics, Auto-Fix & Agency PDF Invoicing (MIT)
 
 > **Live Local-First Web Workstation (Zero Server Upload):** https://ttthkim-hue.github.io/agentbill/
+> **3 Synthetic Sample PDF Reports (Dispute & Agency Packs):** https://meshforge-wasm-pseo.pages.dev/agentbill-samples.html
+> **v2.0.0 5-Tool HTTP/Stdio MCP Server Hub:** https://github.com/ttthkim-hue/p8-revenue-wave-2027
 > **License:** 100% Free, Non-Commercial MIT Open-Source (`LICENSE`)
 
 **AgentBill** is an offline, zero-server-upload toolkit (**Installable CLI + Stdio MCP Server + Local-First Web Workstation**) for developers, startups, and AI automation agencies. Drop raw **OpenAI, Anthropic, Google Gemini, or AWS Bedrock CSV / JSON / JSONL / PDF billing statements** to:
